@@ -4,7 +4,8 @@
 energy to a place already shaped by other people. Enter a gray world made of
 particles. Touch a wall and color travels beyond where you touched. Follow
 the floor marker through the arch and the grains gather into a second space,
-where vines wind around the columns and a figure glows as you reveal it.
+where repeated touches send small lights up through the open spaces
+between the columns.
 
 [Enter The Oasis](https://the-oasis-alpha.vercel.app/)
 

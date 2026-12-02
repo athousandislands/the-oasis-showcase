@@ -1,7 +1,7 @@
 # The orb
 
 The artwork starts with energy gathering into a form you can enter. Scattered
-grains sweep in quickly, slow into place, and carry you into the tunnel when
+grains sweep in quickly, slow into place, and carry you into Threshold when
 you choose to enter.
 
 ![The entrance orb and Enter The Oasis button](../../images/oasis-entrance.jpg)

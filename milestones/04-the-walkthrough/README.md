@@ -1,0 +1,21 @@
+# The four-section walkthrough
+
+Threshold, Exchange, Resonance, and Bloom form one continuous route. The floor chevron follows the visible walking path. Each tap takes a larger step in the direction you are facing. Previous and Next are available anywhere an adjoining section exists. Return trips land at the earlier section's exit.
+
+## Threshold
+
+![Threshold with colour revealed down the carriage](../../images/oasis-threshold.jpg)
+
+## Exchange
+
+![Exchange with colour across the tunnel walls](../../images/oasis-tunnel.jpg)
+
+## Resonance
+
+![Resonance with colour in the floor and central figure](../../images/oasis-chamber.jpg)
+
+## Bloom
+
+![Bloom with blue foliage and colour across the garden](../../images/oasis-bloom.jpg)
+
+These screenshots were captured from the running artwork at the desktop point count after revealing colour in each section.

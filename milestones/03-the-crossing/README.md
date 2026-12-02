@@ -1,6 +1,6 @@
 # The crossing
 
-Selecting Next glides along the remaining path, then the particles gather into Resonance. On arrival, the chamber is gray. Touch to uncover its colour. Repeated touches send small lights upward. If you stay, grains gradually lift from the floor and central figure.
+Selecting Next fades the current view. The particles gather into Resonance with the camera centred at the entrance. Previous uses the same fade and arrival. On arrival, the chamber is gray. Touch to uncover its colour. Repeated touches send small lights upward. If you stay, grains gradually lift from the floor and central figure.
 
 ![Resonance after colour has been revealed](../../images/oasis-chamber.jpg)
 

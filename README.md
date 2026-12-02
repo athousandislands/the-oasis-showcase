@@ -1,22 +1,20 @@
 # The Oasis
 
-An interactive artwork about what happens when you add something to a place
-that already holds other people's marks. A gray orb opens into Leake Street.
-Touch the walls and color follows the surface, travelling past the point you
-touched. A white ring on the floor leads to a second chamber that assembles
-around you.
+**The Oasis** is an interactive artwork about what happens when you add your
+energy to a place already shaped by other people. Enter a gray world made of
+particles. Touch a wall and color travels beyond where you touched. Follow
+the floor marker through the arch and the grains gather into a second space,
+where vines wind around the columns and a figure glows as you reveal it.
 
-[Open the phone-test build](https://the-oasis-alpha.vercel.app/)
+[Enter The Oasis](https://the-oasis-alpha.vercel.app/)
 
-![The Oasis entrance orb above the entry button](images/oasis-entrance.jpg)
+![The entrance orb settling out of scattered particles](images/oasis-entrance.jpg)
 
 ## Milestones
 
-| Stage | What to look for |
-| --- | --- |
-| [The orb](milestones/01-the-orb/README.md) | Scattered grains converge before the visitor enters. |
-| [Leake Street](milestones/02-leake-street/README.md) | Touch reveals pigment from the original graffiti scan. |
-| [The crossing](milestones/03-the-crossing/README.md) | The floor marker moves the viewpoint and the next space gathers out of gray grains. |
+- [The orb](milestones/01-the-orb/README.md) gathers into a shape you can enter.
+- [The tunnel](milestones/02-the-tunnel/README.md) reveals the marks already in its walls.
+- [The crossing](milestones/03-the-crossing/README.md) carries you into the chamber and back.
 
-This repository records the artwork's development. The implementation and raw
-scan assets are kept in the working project.
+The milestone pages pair screenshots from the live artwork with a short note
+on how each interaction works. [Source scan credits](https://the-oasis-alpha.vercel.app/credits.txt)

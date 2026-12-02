@@ -1,9 +1,10 @@
 # The orb
 
-The first thing you see is energy gathering into a shape. The orb is the
-entry point into a place that already has a life of its own.
+The artwork starts with energy gathering into a form you can enter. Scattered
+grains sweep in quickly, slow into place, and carry you into the tunnel when
+you choose to enter.
 
-![The gray particle orb and Enter The Oasis button](../../images/oasis-entrance.jpg)
+![The entrance orb and Enter The Oasis button](../../images/oasis-entrance.jpg)
 
-The entrance uses 30,000 seeded grains. They converge toward their resting
-positions and leave in a staggered morph when the visitor enters.
+The entrance uses 30,000 seeded grains. Each follows a curved ease-out into
+its resting position. The entry prompt appears while the last grains settle.

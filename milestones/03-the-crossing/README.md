@@ -1,15 +1,15 @@
 # The crossing
 
-The floor chevron carries you through the arch. The next enclosure gathers
-in gray and waits for its first touch. On the return trip, the tunnel keeps
-the color you left there.
+Follow the circle on the floor through the arch. The chamber gathers in gray.
+Touch the pillars to uncover color in the climbing vines, or touch the figure
+in the center to make it glow. Repeated touches send small lights up
+between the pillars, where they fade near the ceiling. Turn around to find
+the way back. The tunnel
+keeps the color you left there.
 
-One active cloud receives the full rendering budget. Phones request 600,000
-samples per scene and desktops request 1.2 million. The browser reuses the
-same GPU particle geometry between the two scenes and keeps distinct color
-state for each. Phone motion and dragging rotate the view from a fixed
-position. The floor markers handle travel.
+![The center figure glowing in the particle chamber](../../images/oasis-chamber.jpg)
 
-The second chamber adapts [HIM](https://superspl.at/scene/074676b2) by Shehab
-Mekky under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
-for the noncommercial phone-test build.
+The two spaces use the same GPU particle mesh. The active scene uses up to
+1.2 million grains on desktop or 600,000 on mobile. Each scene keeps its own
+color state. Dragging and phone motion aim the view from a fixed position.
+The floor markers move you between scenes.

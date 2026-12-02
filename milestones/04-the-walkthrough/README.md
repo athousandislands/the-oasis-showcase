@@ -1,6 +1,6 @@
 # The four-section walkthrough
 
-Threshold, Exchange, Resonance, and Bloom form one continuous route. The floor chevron follows the visible walking path. Each tap takes a larger step in the direction you are facing. Previous and Next are available anywhere an adjoining section exists. Return trips land at the earlier section's exit.
+Threshold, Exchange, Resonance, and Bloom form one continuous route. The floor chevron follows the visible walking path. Each tap takes a larger step in the direction you are facing. Previous sits at the lower left and Next at the lower right. Both work wherever an adjoining section exists. Home returns to the orb. Return trips land at the earlier section's exit.
 
 ## Threshold
 

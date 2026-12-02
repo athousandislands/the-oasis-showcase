@@ -25,6 +25,6 @@
 
 ## How to explore
 
-Tap the floor chevron to walk. Turn around and the chevron lets you walk back along the route. Drag or turn your phone to look around. Previous and Next change sections from wherever you are. Tap the surrounding grains to reveal colour, or use Reset colour to send it back to gray. Reform gathers the particles back into the orb.
+Tap the floor chevron to walk. Turn around and the chevron lets you walk back along the route. Drag or turn your phone to look around. Previous and Next change sections from wherever you are. Tap the surrounding grains to reveal colour, or use Reset to send it back to gray. Home gathers the particles back into the orb.
 
 [Scan and recording credits](https://the-oasis-alpha.vercel.app/credits.txt)

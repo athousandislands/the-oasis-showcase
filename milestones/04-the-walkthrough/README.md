@@ -16,6 +16,6 @@ Threshold, Exchange, Resonance, and Bloom form one continuous route. The floor c
 
 ## Bloom
 
-![Bloom with blue foliage and colour across the garden](../../images/oasis-bloom.jpg)
+![Bloom with blue foliage and coral-lit banks along a forest trail](../../images/oasis-bloom.jpg)
 
 These screenshots were captured from the running artwork at the desktop point count after revealing colour in each section.

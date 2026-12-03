@@ -13,7 +13,7 @@
 | **Threshold** | A quiet arrival inside a carriage. The first touches bring out the metal, seats, and traces of light. |
 | **Exchange** | Colour travels along the tunnel walls and exposes marks left by other people. |
 | **Resonance** | The chamber answers colour with strings. Small grains lift between the pillars, and parts of the floor and figure gradually drift upward. |
-| **Bloom** | The garden takes on shades of blue as you paint. A little of the chamber score follows you in. |
+| **Bloom** | The forest opens into deep blues, cyan light, and coral as you paint. A little of the chamber score follows you in. |
 
 ## Milestones
 
@@ -22,6 +22,7 @@
 - [The crossing](milestones/03-the-crossing/README.md) follows the particles into the chamber and explains the ascent.
 - [The four-section walkthrough](milestones/04-the-walkthrough/README.md) covers the floor chevron, Previous and Next, and screenshots of the complete route.
 - [The soundscape](milestones/05-the-soundscape/README.md) describes how one atmosphere carries across all four sections.
+- [Voices, footsteps, and the forest](milestones/06-the-forest-and-voices/README.md) follows the shift toward a dreamlike soundscape and a new setting for Bloom.
 
 ## How to explore
 

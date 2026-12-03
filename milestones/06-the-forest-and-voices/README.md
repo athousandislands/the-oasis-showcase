@@ -10,4 +10,4 @@ Recorded footsteps follow your movement. The surface changes from metal to concr
 
 ## Source
 
-Lake Maggiore, Autumn forest by Corridori Ruggero. The scan was sampled and recoloured for this noncommercial artwork preview. [Original scan](https://superspl.at/scene/cf199d86) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) · [Audio credits](https://the-oasis-alpha.vercel.app/credits.txt)
+Lake Maggiore, Autumn forest by Corridori Ruggero. The scan was sampled and recoloured for this noncommercial artwork preview. [Original scan](https://superspl.at/scene/cf199d86) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) · [Audio credits](../../CREDITS.md)

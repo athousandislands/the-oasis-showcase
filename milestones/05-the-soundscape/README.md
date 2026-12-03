@@ -6,6 +6,6 @@ Grieg's *The Death of Åse*, performed by Musopen Symphony, enters quietly as Re
 
 A touch in Resonance adds a deep bass impact with a long reverberating tail. Reset draws the colour back with a descending swell. Repeated reset presses add to that sound while the same visual wave clears the scene. Audio starts when you enter, can be muted from the sound control, and goes quiet when the page loses focus.
 
-[Recording credits](https://the-oasis-alpha.vercel.app/credits.txt)
+[Recording credits](../../CREDITS.md)
 
 [Read how we added whispers and surface-specific footsteps](../06-the-forest-and-voices/README.md).

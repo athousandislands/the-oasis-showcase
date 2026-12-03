@@ -1,10 +1,10 @@
 # The Oasis
 
+[![The Oasis. A silver aperture and grey particle orb. All that you touch, You Change.](images/oasis-identity.jpg)](https://entertheoasis.vercel.app/)
+
 **The Oasis** is a browser artwork about entering a creative world already in motion. An orb gathers out of darkness. Enter it and the grains become a carriage, a graffiti tunnel, a concrete chamber and a forest. Touch the scene and colour spreads beyond your fingertip. When you return to a room, it still carries the marks you made during the walkthrough.
 
 [Enter The Oasis](https://entertheoasis.vercel.app/) · [Credits and sources](CREDITS.md)
-
-![The grey particle orb above the Enter The Oasis prompt](images/oasis-entrance.jpg)
 
 ## A response to RZ Oasis
 
@@ -44,7 +44,7 @@ The orb holds the energy already present in the creative economy. The scans hold
 
 Drag to look around or turn your phone if motion access is enabled. Hover over the floor chevron to walk on desktop. On touchscreens, tap it for three steps or hold it to keep moving. Use **Previous** and **Next** to change chapters.
 
-Touch the grains to reveal colour. **Reset** pulls the colour away in a wave and **Home** gathers the particles back into the orb from your current sightline. Tap the speaker to hear the opening atmosphere. The camera button downloads a still of your current view.
+Touch the grains to reveal colour. **Reset** pulls the colour away in a wave and **Home** gathers the particles back into the orb from your current sightline. On desktop, the first click starts the opening atmosphere. On touchscreens, tap the speaker or enter the artwork to start sound. The camera button downloads a still of your current view.
 
 ## How it was made
 

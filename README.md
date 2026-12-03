@@ -1,6 +1,6 @@
 # The Oasis
 
-[![The Oasis. A silver aperture and grey particle orb. All that you touch, You Change.](images/oasis-identity.jpg)](https://entertheoasis.vercel.app/)
+[![The Oasis entrance orb, a cloud of grey particles against a black background](images/oasis-entrance-preview.jpg)](https://entertheoasis.vercel.app/)
 
 **The Oasis** is a browser artwork about entering a creative world already in motion. An orb gathers out of darkness. Enter it and the grains become a carriage, a graffiti tunnel, a concrete chamber and a forest. Touch the scene and colour spreads beyond your fingertip. When you return to a room, it still carries the marks you made during the walkthrough.
 

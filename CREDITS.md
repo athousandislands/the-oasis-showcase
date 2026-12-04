@@ -29,8 +29,7 @@ The touch, reset, arrival, crossing and return cues and Bloom’s colour-respons
 ## Text, tools and earlier studies
 
 - **Octavia E. Butler** · Opening line from the Earthseed verse in *Parable of the Sower*, with the line break set as a comma for the opening screen. [Butler’s Earthseed manuscript](https://bpb-us-w2.wpmucdn.com/sites.brown.edu/dist/8/197/files/2020/12/RAVL-Catalog_Final.pdf#page=41)
-- **Jakub Antalik** · The **Working** animation from [Thinking Orbs](https://github.com/Jakubantalik/thinking-orbs) powers the loading indicator. MIT license.
 - **Josh Puckett** · [DialKit](https://github.com/joshpuckett/dialkit) was used to tune relative levels, voice spacing and effects. MIT license.
 - **Three.js contributors** · [Three.js](https://github.com/mrdoob/three.js) and Three Shading Language power the particle renderer. MIT license.
 - **Vite contributors** · [Vite](https://github.com/vitejs/vite) builds the browser experience. MIT license.
-- **Earlier studies** · The opening particle form evolved from [Fragments](https://fragments-ati.vercel.app/). The button glass and pointer highlights evolved from **Pulse**.
+- **Earlier studies** · The opening particle form evolved from [Fragments](https://fragments-ati.vercel.app/).

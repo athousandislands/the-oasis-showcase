@@ -1,11 +1,7 @@
 # The soundscape
 
-A filtered glass drone continues through the route. Threshold adds a faint train hum, which falls farther into the background through Exchange. The sound of one place carries into the next.
+One atmosphere follows the visitor from the orb through all four chapters. The footsteps change with the ground beneath them, and fragments of whispers and humming pass through the rooms.
 
-Grieg's *The Death of Åse*, performed by Musopen Symphony, enters quietly as Resonance forms. Newly revealed colour brings the strings up to a fixed ceiling while the glass drone recedes slightly. Resetting colour brings the balance back down. The chamber score continues into Bloom at a low level beneath soft leaf rustle.
-
-A touch in Resonance adds a deep bass impact with a long reverberating tail. Reset draws the colour back with a descending swell. Repeated reset presses add to that sound while the same visual wave clears the scene. Audio starts when you enter, can be muted from the sound control, and goes quiet when the page loses focus.
+Grieg’s *The Death of Åse* rises as colour spreads through Resonance. In Bloom, a trace of the score sits behind a low, airy drone and a separate swell that grows with touch.
 
 [Recording credits](../../CREDITS.md)
-
-[Read how we added whispers and surface-specific footsteps](../06-the-forest-and-voices/README.md).

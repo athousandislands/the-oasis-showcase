@@ -42,24 +42,15 @@ The orb holds the energy already present in the creative economy. The scans hold
 
 ## How to explore
 
-Drag to look around or turn your phone if motion access is enabled. Hover over the floor chevron to walk on desktop. On touchscreens, tap it for three steps or hold it to keep moving. Use **Previous** and **Next** to change chapters.
-
-Touch the grains to reveal colour. **Reset** pulls the colour away in a wave and **Home** gathers the particles back into the orb from your current sightline. On desktop, the first click starts the opening atmosphere. On touchscreens, tap the speaker or enter the artwork to start sound. The camera button downloads a still of your current view.
+Drag to look around, or turn your phone with motion access enabled. Use the floor arrow to walk and **Previous** or **Next** to change chapters. Touch the grains to reveal colour. You can reset the colour, return to the orb, mute the sound or save a still.
 
 ## How it was made
 
-The four settings come from 3D scans. Each was cropped and sampled into points with baked colour. In the browser, one active particle scene handles formation, colour reveal and motion. Scene-specific desktop and mobile point budgets keep the most detail where it matters. The app can prefetch the next chapter’s base points while you explore the current one.
-
-One airy sound bed runs through the journey. Surface-specific footsteps ground the spaces while occasional voices, train hum, forest rustle and Grieg’s strings shift the sense of place. Resonance’s visual lift also works with the sound muted. The entrance draws on **Fragments**, and the glass controls draw on **Pulse**, earlier studies in the same practice.
-
-This repository documents the artwork and its development through working screenshots, notes and credits.
+Four 3D scans become particle environments in the browser. The soundtrack carries from room to room, with recorded footsteps, passing voices and music that responds as you reveal colour.
 
 ## Milestones
 
-- [The orb](milestones/01-the-orb/README.md) follows the entrance from scattered grains to the first section.
-- [The tunnel](milestones/02-the-tunnel/README.md) shows how colour spreads across a scanned surface.
-- [The crossing](milestones/03-the-crossing/README.md) follows the particles into the chamber and explains the ascent.
-- [The four-section walkthrough](milestones/04-the-walkthrough/README.md) covers moving through the spaces and looking around.
-- [The soundscape](milestones/05-the-soundscape/README.md) describes how one atmosphere carries across all four sections.
-- [Voices, footsteps and the forest](milestones/06-the-forest-and-voices/README.md) follows the shift towards a dreamlike soundscape and a new setting for Bloom.
-- [The public release](milestones/07-the-public-release/README.md) brings together the opening quote, distinct arrival and return sounds, scene prefetching and still capture.
+- [The orb](milestones/01-the-orb/README.md) established the particle form that opens the journey.
+- [The four-chapter walkthrough](milestones/04-the-walkthrough/README.md) brought the scenes and colour reveal into one continuous experience.
+- [The soundscape](milestones/05-the-soundscape/README.md) gave each chapter a different sound within a shared atmosphere.
+- [The public release](milestones/07-the-public-release/README.md) brought together the opening quote and the ability to keep a frame.

@@ -17,13 +17,14 @@ Field recordings and voices were trimmed, filtered or level-matched for the mix.
 - **Carriage** · [On a train in Belgium, inside an empty wagon](https://freesound.org/people/felix.blume/sounds/189701/) by **Félix Blume**.
 - **Chamber strings** · **Edvard Grieg**, *The Death of Åse* from *Peer Gynt Suite No. 1*, performed by **Musopen Symphony**. [Public-domain recording](https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_II._The_Death_of_Aase_(Musopen_Symphony).flac).
 - **Forest air** · [Forest, close up of trees rustling in the wind](https://freesound.org/people/Anya_Media/sounds/523389/) by **Anya Media**.
+- **Bloom drone** · [Deep Bass Drone with an Airy, Floating Atmosphere](https://freesound.org/people/bassimat/sounds/875154/) by **bassimat**, based on a sample from [CAT-FOX_ALEX’s Ture Sound Records](https://freesound.org/people/CAT-FOX_ALEX/packs/46157/). Edited into a level-matched loop.
 - **Threshold footsteps** · [Footsteps on Metal](https://freesound.org/people/IENBA/sounds/698697/) by **IENBA**.
 - **Exchange footsteps** · [Footsteps on Concrete](https://freesound.org/people/jpkweli/sounds/154774/) by **jpkweli**.
 - **Resonance footsteps** · [Footsteps On Gravel](https://freesound.org/people/IENBA/sounds/818562/) by **IENBA**.
 - **Bloom footsteps** · [Footsteps, sneakers on gravel and leaves](https://freesound.org/people/SpliceSound/sounds/218304/) by **SpliceSound**.
 - **Voices** · [whispered hello goodbye german english](https://freesound.org/people/balloonhead/sounds/364972/) by **balloonhead**, [Wow look at them all](https://freesound.org/people/phatkatz4/sounds/192171/) by **phatkatz4**, and [Woman Humming Softly](https://freesound.org/people/MayaTakeda/sounds/646179/) by **MayaTakeda**.
 
-The touch, reset, arrival, crossing and return cues are synthesized in the artwork.
+The touch, reset, arrival, crossing and return cues and Bloom’s colour-responsive swell are synthesized in the artwork.
 
 ## Text, tools and earlier studies
 
